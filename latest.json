@@ -1,23 +1,23 @@
 {
-  "created_utc": "2026-12-14T06:35:58.316348+00:00",
-  "candle_end_utc": "2026-12-14T06:30:00+00:00",
-  "deadline_utc": "2026-12-14T10:30:00+00:00",
-  "price": 47457.85,
+  "created_utc": "2026-12-15T02:42:28.660904+00:00",
+  "candle_end_utc": "2026-12-15T02:30:00+00:00",
+  "deadline_utc": "2026-12-15T06:30:00+00:00",
+  "price": 45624.71,
   "direction": null,
   "target": null,
   "invalidation": null,
-  "ema5": 47437.13,
-  "ema13": 47407.01,
-  "ema50": 47583.93,
-  "ema_alignment": "MIXED",
+  "ema5": 45571.72,
+  "ema13": 45658.26,
+  "ema50": 46193.44,
+  "ema_alignment": "BEARISH",
   "ema_confirmed": false,
   "reward_risk": 0.0,
   "decision": "NO TRADE",
   "model_class": 1,
   "probabilities": {
-    "down": 0.2842,
-    "neutral": 0.3633,
-    "up": 0.3525
+    "down": 0.2621,
+    "neutral": 0.7135,
+    "up": 0.0244
   },
   "model": "XGBoost ATR 90D"
 }
